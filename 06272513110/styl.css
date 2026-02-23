@@ -1,0 +1,61 @@
+*{
+    font-family: "Century Gothic", Verdana, sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #F0EAE2;
+    margin: 0;
+}
+
+header, footer{
+    background-image: url("cegla.jpg");
+    color: white;
+    height: 60px;
+    text-align: center;
+    line-height: 60px;
+}
+
+main{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+nav{
+    background-color: #824555;
+    width: 80%;
+    height: 60px;
+    line-height: 60px;
+}
+
+aside{
+    width: 20%;
+    height: 560px;
+    text-align: right;
+    overflow: hidden;
+}
+
+aside img{
+    width: 100%;
+}
+
+section{
+    width: 40%;
+    height: 500px;
+    overflow: auto;
+}
+
+h2{
+    text-align: center;
+}
+
+a{
+    color: #F0EAE2;
+    padding-left: 100px;
+    font-size: 180%;
+    text-decoration: none;
+}
+
+a:hover{
+    color: white;
+}
